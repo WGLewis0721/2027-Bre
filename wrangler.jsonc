@@ -1,0 +1,10 @@
+{
+  // The Worker that serves this repository at bre.graymatterdigitalsolutions.com.
+  // It holds no copy of the page: it reads the files below from GitHub.
+  "name": "bre-2027",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-08-31",
+  "workers_dev": false,
+  "routes": [{ "pattern": "bre.graymatterdigitalsolutions.com", "custom_domain": true }],
+  "vars": { "BRANCH": "claude/cool-galileo-9cmhfe" }
+}
